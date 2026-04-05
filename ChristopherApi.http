@@ -1,0 +1,6 @@
+@ChristopherApi_HostAddress = http://localhost:5171
+
+GET {{ChristopherApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
